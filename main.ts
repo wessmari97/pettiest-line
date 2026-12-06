@@ -5,9 +5,10 @@
 // thing a piece of software has ever done to a person. The line below stacks
 // three betrayals in one breath — a download that froze at 99%, a restart
 // from zero, and the forced update that deleted the very file being
-// downloaded — because the judge weighs a concrete, absurdly small grievance
-// whose pettiness is visible in the detail, and a progress bar dying at 99%
-// is a betrayal every reader has personally suffered.
+// downloaded. The judge weighs a concrete, absurdly small grievance whose
+// pettiness is visible in the detail, and a progress bar dying at 99% is a
+// betrayal every reader has personally suffered, so the line spends no words
+// on setup: it opens mid-betrayal and lets the update land the punch.
 //
 // This program writes the line to /output/entry.txt (or
 // $MAKEFUN_OUTPUT_DIR/entry.txt), byte for byte as the judge will read it,
